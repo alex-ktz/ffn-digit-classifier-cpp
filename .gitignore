@@ -1,0 +1,12 @@
+# build output
+*.o
+mlpnetwork
+mlpnetwork.exe
+cmake-build-*/
+
+# submission archive and assignment text
+ex4.tar
+ex4.pdf
+
+# IDE
+.idea/
